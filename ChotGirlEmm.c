@@ -163,7 +163,7 @@ int main(void)
     return 0;
 }
 
------------------------------------------------------------------------*/
+-----------------------------------------------------------------------
 
 struct score
 {
@@ -182,4 +182,182 @@ int main(void)
     printf("수학 : %d\n", ps -> math);
 
     return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    char a = 'A';
+
+    printf("%c\n", a);
+    printf("%d\n", a);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    double Apple;
+    int Samsung;
+
+    Apple = 5.0 / 2.0;
+    Samsung = 5 / 2;
+
+    printf("Apple: %.1f\n", Apple);
+    printf("Samsung: %d\n", Samsung);
+
+    Apple = 5 / 2.0;
+    Samsung = 5.0 / 2;
+
+    printf("Apple: %.1f\n", Apple);
+    printf("Samsung: %d\n", Samsung);
+    printf("(5 / 2): %.1f\n", (float)5 / 2);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 30;
+    int res;
+
+    res = (a > 10) && (a < 20);
+    printf("%d\n", res);
+
+    res = (a < 10) || (a > 20);
+    printf("%d\n", res);
+
+    res = !(a >= 30);
+    printf("%d\n", res);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 10;
+    int b = 20;
+    int res;
+
+    res = (a < 0) && (++b > 20);
+
+    printf("res: %d, a: %d, b: %d\n", res, a, b);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 10;
+    int b = 20;
+    int res = 2;
+
+    a += 20;
+
+    res *= b + 10;
+
+    printf("a = %d, b = %d\n", a, b);
+    printf("result = %d\n", res);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 10;
+    int b = 20;
+    int res;
+
+    res = (a > b) ? a : b;
+
+    printf("큰 값 : %d\n", res);
+
+    return 0;
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 20;
+    int b = 10;
+
+    if (a > b)
+    {
+        printf("a > b\n");
+    }
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 10;
+    int b = 20;
+
+    if (a > b)
+    {
+        printf("a > b\n");
+    }
+
+    else
+    {
+        printf("a < b\n");
+    }
+}
+
+------------------------------------------------------------------------
+
+int main(void)
+{
+    int a = 10;
+    int b = 10;
+
+    if (a > b)
+    {
+        printf("a > b\n");
+    }
+
+    else if (a < b)
+    {
+        printf("a < b\n");
+    }
+
+    else
+    {
+        printf("a == b\n");
+    }
+
+    return 0;
+}
+
+------------------------------------------------------------------------*/
+
+int main(void)
+{
+    char ch;
+    printf("영어 소문자 입력: ");
+
+    scanf("%c", &ch);
+
+    switch (ch)
+    {
+        case 'a': printf("모음"); break;
+        case 'e': printf("모음"); break;
+        case 'i': printf("모음"); break;
+        case 'o': printf("모음"); break;
+        case 'u': printf("모음"); break;
+        default: printf("자음");
+    }
 }
