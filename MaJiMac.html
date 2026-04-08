@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang = "ko">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale=1.0">
+    <title>Amugunna</title>
+</head>
+<body>
+<label class = "reg" for = "class">학과를 선택하세요</label>
+    <select id = "class">
+        <optgroup label = "공과대학"><option value = "archi">건축공학과</option>
+        <option value = "machanic">기계공학과</option>
+        <option value = "indust">산업공학과</option>
+        <option value = "elec">전기전가공학과</option>
+        <option value = "computer" selected>컴퓨터공학과</option>
+        <option value = "chemical">화학공학과</option>
+        </optgroup>
+        <optgroup label = "인문대학">
+        <option value = "history">사학과</option>
+        <option value = "lang">어문학부</option>
+        <option value = "philo">철학</option>
+       </optgroup>
+    </select>
+    <br>
+    <br>
+    <br>
+    <p>영어 주제 선택</p>
+    <input type = "text" id = "interest" list = "choices">
+    <datalist id = "choices">
+        <option value = "grammar" label = "문법"></option>
+        <option value = "voca" label = "어휘"></option>
+        <option value = "speaking" label = "회화"></option>
+        <option value = "listening" label = "리스닝"></option>
+        <option value = "news" label = "뉴스청취"></option>
+    </datalist>
+    <br>
+    <br>
+    <br>
+    <ul>
+        <li>
+            <label>10초 남았어 빨리 해 !!!!!</label>
+            <progress value = "50" max = "60"></progress>
+        </li>
+        <br>
+        <li>
+            <label>이제 30% 했네, 넌 이제 끝이야 ㅋㅋㅋㅋ</label>
+            <progress value = "30" max = "100"></progress>
+        </li>
+    </ul>
+    <br>
+    <br>
+    <br>
+    <fieldset>
+        <legend>도형 서식 입력</legend>
+        <label class = "reg" for = "class">선종류</label>
+        <select size = "3" id = line multiple>
+        <option value = "no">선없음</option>
+        <option value = "sil">실선</option>
+        <option value = "jum" selected>점선</option>
+        </select>
+        </optgroup>
+        <br>
+        <br>
+        <label>선두께 <input type = "number" min="1"></label>
+        <label>선색 <input type = "color" size = "6"></label>
+        <br>
+        <br>
+        <label>투명도(0~100) : <input style = "color : skyblue" type = "range"></label>
+    </fieldset>
+    <br>
+    <br>
+    <br>
+    <h2>☕️카페 주문 & 선호도 조사</h2>
+    <h3>주문 방법</h3>
+    <ol>
+        <li>음료를 선택한다.</li>
+        <li>추가 옵션을 고른다.</li>
+        <li>개인 정보를 입력한다.</li>
+        <li>주문 버튼을 누른다.</li>
+    </ol>
+    <h3>인기 메뉴</h3>
+    <ul>
+        <li>아메리카노</li>
+        <li>카페라떼</li>
+        <li>바닐라라떼</li>
+        <li>초코칩 프라푸치노</li>
+    </ul>
+    <fieldset>
+        <legend>1. 기본 정보</legend>
+        <label>이름:</label>
+        <input type = "text">
+        <br>
+        <br>
+        <label>학번:</label>
+        <input type = "text">
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>2. 음료 선택</legend>
+        <input type = "radio"> 아메리카노
+        <br>
+        <input type = "radio"> 카페라떼
+        <br>
+        <input type = "radio"> 바닐라라떼
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>3. 추가 옵션</legend>
+        <input type = "checkbox"> 아이스
+        <br>
+        <input type = "checkbox"> 샷 추가
+        <br>
+        <input type = "checkbox"> 시럽 추가
+    </fieldset>
+    <br>
+    <fieldset>
+        <form>
+        <legend>4. 요청 사항</legend>
+        <textarea rows = "3" placeholder = "요청 사항을 입력하세요"></textarea>
+    </fieldset>
+    <br>
+    <input type = "submit" value = "주문하기">
+    <input type = "submit", type = "reset" value = "다시 작성">
+</form>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h2>🎉 학교 축제 참가 신청 종합 프로젝트</h2>
+    <h5><p><a href = "#hengsa">행사 소개 </a><a href = "#jinheng">진행 순서 </a><a href = "#chamga">참가 신청</a></p></h5>
+    <h3 id = "hengsa">📌 행사 소개</h3>
+    <ul>
+        <li>웹 프로그래밍 체험 부스</li>
+        <li>AI 작품 전시</li>
+        <li>게임 제작 체험</li>
+    </ul>
+    <h3 id = "jinheng">🕒 행사 진행 순서</h3>
+    <ol>
+        <li>입장 및 출석 확인</li>
+        <li>희망 부스 선택</li>
+        <li>체험 진행</li>
+        <li>만족도 조사</li>
+    </ol>
+    <h4>현재 신청 진행률</h4>
+    <progress value = "70" max = "100"></progress> 70%
+    <h3 id = "chamga">📝 참가 신청 폼</h3>
+    <fieldset>
+        <legend>기본 정보</legend>
+        <label>이름:</label>
+        <input type = "text">
+        <br>
+        <br>
+        참가 날짜: <input type = "date" placeholder = "연도. 월. 일.">
+        <br>
+        <br>
+        희망 시간: <input type = "time" placeholder = "-- --:--">
+        <br>
+        <br>
+        참가 부스:
+    <input type = "text" id = "interest" list = "choices" value = "웹 프로그래밍">
+    </fieldset>
+    <br>
+    <input type = "submit" value = "신청 완료">
+    <p><a href = ><h5>맨 위로 이동</h5></a></p>
+</body>
+</html>

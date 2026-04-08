@@ -14,16 +14,32 @@ if __name__ == "__main__":
     c = TNode(30, f, None)
     root = TNode(10, b, c)
 
-def leaf(n):
-    if n is None:
+def TotalCost(node):
+    if not node:
         return 0
+    return node.data + TotalCost(node.left) + TotalCost(node.right)
 
-    if n.left is None and n.right is None:
-        return n.data
+def FinalCost(node):
+    if not node:
+        return 0
+    
+    if not node.left and not node.right:
+        return node.data
+    
+    return FinalCost(node.left) + FinalCost(node.right)
 
-    else:
-        return leaf(n.left) + leaf(n.right)
+def MaxCost(node):
+    if not node:
+        return 0
+    
+    if not node.left and not node.right:
+        return node.data
+    
+    left = MaxCost(node.left) if node.left else 0
+    right = MaxCost(node.right) if node.right else 0
+    
+    return node.data + max(left, right)
 
-print("TotalCost : <%d>" % (root.data + b.data + c.data + d.data + e.data + f.data + g.data))
-print("FinalCost : <%d>" % ())
-print("MaxCost : <%d>" %  (root.data + c.data + f.data + g.data))
+print("TotalCost : <%d>" % (TotalCost(root)))
+print("FinalCost : <%d>" % (FinalCost(root)))
+print("MaxCost : <%d>" %  (MaxCost(root)))
